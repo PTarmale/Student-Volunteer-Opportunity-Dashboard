@@ -8,7 +8,7 @@ The dashboard helps students discover volunteering programs and compare importan
 
 ## 🖥️ Dashboard Preview
 
-![Student Volunteer Opportunity Dashboard](images/dashboard-preview.png)
+![Student Volunteer Opportunity Dashboard](./images/dashboard-preview.png)
 
 ---
 
@@ -29,7 +29,7 @@ The dashboard provides insights into:
 ## ✨ Dashboard Features
 
 ### 1. KPI Summary
-- Displays the total number of sectors represented in the dataset.
+- Displays the total sectors represented in the dataset.
 
 ### 2. Interactive Filters
 Users can filter the dashboard using:
@@ -44,7 +44,7 @@ Displays the minimum-age measure and its scale.
 A chart showing the sum of minimum age by sector and location.
 
 ### 5. Geographic Map
-Displays the geographic information associated with opportunity locations and organization headquarters.
+Displays geographic information associated with opportunity locations and organization headquarters.
 
 ### 6. Opportunity Details Table
 Provides detailed information about:
@@ -92,7 +92,7 @@ The Excel dataset contains **30 records and 20 columns**.
 
 ### 📥 Download Dataset
 
-[**Click here to view/download the Excel Dataset**](data/volunteer%20data%20collection.xlsx)
+[**Download Excel Dataset**](./data/volunteer%20data%20collection.xlsx)
 
 ---
 
@@ -125,15 +125,15 @@ Student-Volunteer-Opportunity-Dashboard/
 ## 🚀 How to Use This Project
 
 1. Clone or download this repository.
-2. Download the Power BI report using the link below.
-3. Open the `.pbix` file using Microsoft Power BI Desktop.
-4. If prompted, connect the Excel dataset.
-5. Refresh the data if required.
-6. Explore the dashboard using the Sector, Location, and Duration filters.
+2. Open the Power BI report using Microsoft Power BI Desktop.
+3. If prompted, connect the Excel dataset.
+4. Refresh the data if required.
+5. Explore the dashboard using the Sector, Location, and Duration filters.
+6. Analyze the charts, map, and opportunity details table.
 
 ### 📊 Power BI Dashboard
 
-[**Click here to open/download the Power BI Report (.pbix)**](dashboard/volunteer%20dashboard.pbix)
+[**Download Power BI Dashboard (.pbix)**](./dashboard/volunteer%20dashboard.pbix)
 
 ---
 
