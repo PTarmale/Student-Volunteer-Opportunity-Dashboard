@@ -1,107 +1,160 @@
-# Student Volunteer Opportunity Dashboard
+# 📊 Student Volunteer Opportunity Dashboard
 
-An interactive **Power BI dashboard** for exploring student volunteer and fellowship opportunities by sector, location, and duration. The report brings together summary cards, a minimum-age visual, a geographic map, interactive slicers, and a detailed opportunity table.
+An interactive **Power BI Dashboard** designed to explore and analyze student volunteer opportunities across different sectors, organizations, locations, and program durations.
 
-<p align="center">
-  <img src="images/dashboard-preview.png" alt="Student Volunteer Opportunity Dashboard preview" width="100%">
-</p>
-
-## Project Overview
-
-Finding suitable volunteering opportunities can involve checking multiple organizations and comparing program details. This project organizes opportunity information in an Excel dataset and presents it through an interactive Power BI report.
-
-The dashboard allows viewers to filter the available records and review details such as the sector, organization, program, duration, location, certificate availability, and deadline.
-
-## Dashboard Highlights
-
-- **Sector, Location, and Duration slicers** to filter the report.
-- **Total Sectors card** displaying the summary value shown in the report.
-- **Minimum-age gauge** showing the minimum-age measure and its scale.
-- **Sector and Location chart** displaying the sum of minimum age by sector and location.
-- **Location and HQ map** showing geographic information for locations and organization headquarters.
-- **Opportunity details table** with sector, website, certificate, deadline, duration, location, organization, and program.
-
-## Dashboard Preview
-
-The screenshot above is included in the `images/` folder. To explore the interactive report, open the `.pbix` file included in `dashboard/`.
-
-## Dataset
-
-**File:** `data/volunteer data collection.xlsx`
-
-The workbook contains two worksheets, `Table1` and `Sheet1`. Each worksheet has 30 records and 20 columns.
-
-| Column | Description |
-|---|---|
-| `ID` | Opportunity record identifier |
-| `Organization` | Organization offering the program |
-| `Type` | Opportunity type |
-| `Sector` | Sector or focus area |
-| `Program` | Program name |
-| `HQ` | Organization headquarters |
-| `Location` | Opportunity location or coverage |
-| `Mode` | Program delivery mode |
-| `Duration` | Program duration |
-| `Eligibility` | Intended participant group |
-| `Min Age` | Minimum age recorded for the opportunity |
-| `Stipend` | Stipend information |
-| `Certificate` | Certificate availability |
-| `LOR` | Letter of recommendation information |
-| `Mentorship` | Mentorship availability |
-| `International Exposure` | International exposure information |
-| `SDG Goal` | Related Sustainable Development Goal |
-| `Skills Gained` | Skills associated with the program |
-| `Deadline` | Application deadline information |
-| `Website` | Organization or program website reference |
-
-## Tools & Technologies
-
-- **Microsoft Power BI Desktop** — report creation, data visualization, slicers, and map.
-- **Microsoft Excel** — dataset storage and preparation.
-
-## Repository Structure
-
-```text
-Student-Volunteer-Opportunity-Dashboard/
-├── dashboard/
-│   └── volunteer dashboard.pbix
-├── data/
-│   └── volunteer data collection.xlsx
-├── images/
-│   └── dashboard-preview.png
-└── README.md
-```
-
-## How to Use
-
-1. Clone or download this repository.
-2. Open `dashboard/volunteer dashboard.pbix` using Power BI Desktop.
-3. If Power BI requests the source workbook, point it to `data/volunteer data collection.xlsx`.
-4. Refresh the data if required.
-5. Use the **Sector**, **Location**, and **Duration** slicers to filter the dashboard.
-6. Explore the charts, map, and opportunity details table.
-
-## Notes
-
-- The dashboard and dataset in this repository are the project files supplied for this project.
-- The workbook has two worksheets with the same column structure. If you update the data, make sure you update the worksheet used by the Power BI report.
-- Opportunity details and application deadlines may change. Check the relevant organization’s official information before applying.
-- The map and charts depend on the location and other values available in the dataset.
-
-## Future Scope
-
-- Add more verified volunteer and fellowship opportunities.
-- Add additional filters for mode, eligibility, stipend, and certificate availability.
-- Add verified clickable links to organization and program websites.
-- Include a last-verified date for opportunity information.
-- Improve comparisons between programs and locations.
-
-## Author
-
-**PTarmale**
-
-- GitHub: [https://github.com/PTarmale](https://github.com/PTarmale)
+The dashboard helps students discover volunteering programs and compare important information through interactive filters, charts, maps, and a detailed data table.
 
 ---
 
-If you find this project useful, feel free to explore the report and dataset.
+## 🖥️ Dashboard Preview
+
+![Student Volunteer Opportunity Dashboard](images/dashboard-preview.png)
+
+---
+
+## 🎯 Project Objective
+
+The main objective of this project is to organize student volunteer opportunities in one place and make it easier to explore programs based on different criteria.
+
+The dashboard provides insights into:
+- Different volunteering sectors.
+- Organization headquarters and opportunity locations.
+- Program durations.
+- Minimum age requirements.
+- Certificates and other program benefits.
+- Organization and program details.
+
+---
+
+## ✨ Dashboard Features
+
+### 1. KPI Summary
+- Displays the total number of sectors represented in the dataset.
+
+### 2. Interactive Filters
+Users can filter the dashboard using:
+- Sector
+- Location
+- Duration
+
+### 3. Minimum Age Gauge
+Displays the minimum-age measure and its scale.
+
+### 4. Sector and Location Analysis
+A chart showing the sum of minimum age by sector and location.
+
+### 5. Geographic Map
+Displays the geographic information associated with opportunity locations and organization headquarters.
+
+### 6. Opportunity Details Table
+Provides detailed information about:
+- Sector
+- Website
+- Certificate availability
+- Application deadline
+- Duration
+- Location
+- Organization
+- Program
+
+---
+
+## 📂 Dataset Information
+
+**Dataset:** Volunteer Data Collection
+
+The Excel dataset contains **30 records and 20 columns**.
+
+### Dataset Columns
+
+| Column | Description |
+|---|---|
+| ID | Unique opportunity ID |
+| Organization | Organization name |
+| Type | Volunteer or fellowship |
+| Sector | Opportunity sector |
+| Program | Program name |
+| HQ | Organization headquarters |
+| Location | Opportunity location |
+| Mode | Online, Offline or Hybrid |
+| Duration | Program duration |
+| Eligibility | Eligible participants |
+| Min Age | Minimum age requirement |
+| Stipend | Stipend information |
+| Certificate | Certificate availability |
+| LOR | Letter of Recommendation |
+| Mentorship | Mentorship availability |
+| International Exposure | International exposure |
+| SDG Goal | Sustainable Development Goal |
+| Skills Gained | Skills developed |
+| Deadline | Application deadline |
+| Website | Organization website reference |
+
+### 📥 Download Dataset
+
+[**Click here to view/download the Excel Dataset**](data/volunteer%20data%20collection.xlsx)
+
+---
+
+## 🛠️ Tools & Technologies
+
+- **Microsoft Power BI** – Dashboard development and data visualization.
+- **Microsoft Excel** – Dataset storage and data preparation.
+
+---
+
+## 📁 Project Structure
+
+```text
+Student-Volunteer-Opportunity-Dashboard/
+│
+├── dashboard/
+│   └── volunteer dashboard.pbix
+│
+├── data/
+│   └── volunteer data collection.xlsx
+│
+├── images/
+│   └── dashboard-preview.png
+│
+└── README.md
+```
+
+---
+
+## 🚀 How to Use This Project
+
+1. Clone or download this repository.
+2. Download the Power BI report using the link below.
+3. Open the `.pbix` file using Microsoft Power BI Desktop.
+4. If prompted, connect the Excel dataset.
+5. Refresh the data if required.
+6. Explore the dashboard using the Sector, Location, and Duration filters.
+
+### 📊 Power BI Dashboard
+
+[**Click here to open/download the Power BI Report (.pbix)**](dashboard/volunteer%20dashboard.pbix)
+
+---
+
+## 🔮 Future Enhancements
+
+- Add more volunteering opportunities.
+- Include additional interactive filters.
+- Add verified clickable organization website links.
+- Improve geographical analysis.
+- Include more comparison features.
+
+---
+
+## 👩‍💻 Author
+
+**Prachi Tarmale**
+
+GitHub Profile: [PTarmale](https://github.com/PTarmale)
+
+Project Repository: [Student Volunteer Opportunity Dashboard](https://github.com/PTarmale/Student-Volunteer-Opportunity-Dashboard)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
